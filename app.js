@@ -43,7 +43,8 @@ try {
   $('#plist').innerHTML = '<p class="note">לא הצלחנו לטעון את המוצרים. נסו לרענן את הדף.</p>';
 }
 
-const PHONE = String(S.whatsapp || '').replace(/\D/g, '');
+// Normalize Israeli numbers: 05X… / 5X… (Sheets drops the leading 0) → 9725X…
+const PHONE = (d => d.startsWith('0') ? '972' + d.slice(1) : (/^5\d{8}$/.test(d) ? '972' + d : d))(String(S.whatsapp || '').replace(/\D/g, ''));
 const CUT = S.cutoff || '14:00';
 const list = k => String(S[k] || '').split('|').map(x => x.trim()).filter(Boolean);
 const wa = txt => `https://wa.me/${PHONE}?text=${encodeURIComponent(txt)}`;
