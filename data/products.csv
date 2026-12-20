@@ -1,4 +1,4 @@
-voltage,charge_voltage,series,amps,price,in_stock,description,show
-48,54.6,13S,5,249,כן,קורקינטים ואופניים חשמליים נפוצים,כן
-60,67.2,16S,5,289,כן,קורקינטים חזקים וקטנועים,כן
-72,84,20S,5,329,כן,קטנועים וכלים בהספק גבוה,כן
+voltage,charge_voltage,series,amps,price,in_stock,description,show,brand,image
+48,54.6,13S,5,249,כן,קורקינטים ואופניים חשמליים נפוצים,כן,GOJUSIN GJS,
+60,67.2,16S,5,289,כן,קורקינטים חזקים וקטנועים,כן,GOJUSIN GJS,
+72,84,20S,5,329,כן,קטנועים וכלים בהספק גבוה,כן,,

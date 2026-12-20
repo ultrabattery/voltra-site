@@ -10,7 +10,9 @@ Static site (no build step) hosted on GitHub Pages. Hebrew, RTL. Orders go out v
 - `voltra-sheet.xlsx` – template to create the Google Sheet.
 
 ## Data (Google Sheet, tabs `products` and `settings`)
-- products: `voltage, charge_voltage, series, amps, price, in_stock (כן/לא), description, show (כן/לא)`
+- products: `voltage, charge_voltage, series, amps, price, in_stock (כן/לא), description, show (כן/לא)`, optional `brand`, `image` (URL)
+- Product photos: `images/<voltage>.jpg|png|webp` (e.g. images/48.jpg). Missing photo → built-in SVG illustration. Brand fallback per voltage is DEFAULT_BRAND in app.js (48/60 = GOJUSIN GJS).
+- Payment options are fixed in app.js (PAY array): credit card via secure payment link, Apple/Google Pay, Bit, PayBox, cash on delivery, bank transfer. The sheet `payments` row is no longer used.
 - settings (`key,value`): `whatsapp` (972…), `cutoff` (14:00), `announcement` (yellow banner, empty = hidden), `payments` and `connectors` (values separated by `|`)
 - Sheet must be shared "Anyone with the link – Viewer". Read via gviz CSV endpoint.
 
